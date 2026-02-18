@@ -1,73 +1,75 @@
-# React + TypeScript + Vite
+📝 Create-Form — Dynamic Form Builder (React + TypeScript)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Create-Form — это современное веб-приложение, разработанное с использованием React, TypeScript и Vite, которое демонстрирует навыки в построении интерактивных пользовательских интерфейсов и логики обработки форм.
+Проект ориентирован на создание и управление формами с валидацией, динамическими полями и отзывчивым UI.
 
-Currently, two official plugins are available:
+🚀 🚀 Описание проекта
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Это приложение представляет собой генератор/обработчик форм, в котором пользователь может вводить данные через настраиваемый интерфейс.
+Проект показывает умение:
 
-## React Compiler
+✔️ Работать с React + TypeScript
+✔️ Строить интерактивные интерфейсы и формы
+✔️ Настраивать сбор данных и обработку событий в UI
+✔️ Разрабатывать проект с современным инструментарием фронтенда
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+📦 Структура репозитория:
 
-## Expanding the ESLint configuration
+/src          — исходный код приложения
+package.json  — зависимости и скрипты проекта
+tsconfig.json — конфигурация TypeScript
+vite.config.ts — конфигурация сборщика Vite
+index.html    — корневой HTML
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+🎯 Функциональные возможности
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+🎛️ Динамическое создание форм
+Пользовательский интерфейс для ввода данных через элементы формы с поддержкой:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+текстовых полей
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+чекбоксов
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+textarea и других типичных полей формы
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+⚡ Валидация и управление состоянием
+Реализована базовая логика валидации полей и управление состоянием формы через React-хуки.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+📊 Чистая архитектура и типизация
+Проект полностью написан на TypeScript — это увеличивает надежность кода и облегчает поддержку.
+
+🛠️ Технологии
+
+React — библиотека UI
+
+TypeScript — строгая типизация
+
+Vite — быстрый сборщик
+
+HTML/CSS — стилизация интерфейса
+
+ESLint/TSConfig — качественный код и стандарты
+
+🧪 Как развернуть локально
+
+🔹 Клонировать репозиторий
+
+git clone https://github.com/SergeevVlad1/create-form.git
+
+
+🔹 Перейти в директорию проекта
+
+cd create-form
+
+
+🔹 Установить зависимости
+
+npm install
+
+
+🔹 Запустить приложение
+
+npm run dev
+
+
+Приложение запустится в браузере с горячей перезагрузкой.
